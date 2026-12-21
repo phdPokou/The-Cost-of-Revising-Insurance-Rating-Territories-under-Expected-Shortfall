@@ -1,0 +1,24 @@
+\ifdefined\imebox\else\newsavebox{\imebox}\fi
+\begin{table*}[tbp]
+\centering
+\caption{Administrative validation in continental France, 2022--2024.}
+\label{tab:prediction}
+\small\setlength{\tabcolsep}{4pt}
+\begin{lrbox}{\imebox}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Model & Commune-yr & Records & O/P & MAE & Joint & Sim. & QL90 \\
+\midrule
+R0 & 103158 & 5700 & 1.250 & 56.830 & 0.468 & 0.132 & 11.132 \\
+R1 & 103158 & 5700 & 1.224 & 57.699 & 0.468 & 0.113 & 11.146 \\
+R2 & 103158 & 5700 & 1.224 & 58.624 & 0.468 & 0.316 & 11.130 \\
+R2-independent & 103158 & 5700 & 1.224 & 58.624 & 0.468 & 0.120 & 11.130 \\
+\bottomrule
+\end{tabular}
+\end{lrbox}
+\ifdim\wd\imebox>\linewidth\resizebox{\linewidth}{!}{\usebox{\imebox}}\else\usebox{\imebox}\fi
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\footnotesize
+O/P is the observed to predicted ratio. MAE is per 1,000 commune-years. Joint and Sim. are observed and simulated conditional neighbour exceedance frequencies. QL90 is mean pinball loss per department-year in counts.
+\end{minipage}
+\end{table*}

@@ -1,0 +1,159 @@
+{
+  "data_root": "C:\\Users\\fredy\\Downloads\\Data_IME",
+  "device": "cuda",
+  "inputs": {
+    "cat": {
+      "name": "catnat_gaspar_2026-08-19.csv",
+      "sha256": "0dc298009f2f483ca03811084cc04142af46465c920387ae06018f1e8cbbcf8f",
+      "size": 41547000
+    },
+    "figure5_adverse_return_ecdf.csv": {
+      "name": "figure5_adverse_return_ecdf.csv",
+      "sha256": "fb620e7ce3e7bcf95853d3cfbbdd2ae9dea67e2e30d89521691134666adca52c",
+      "size": 315353
+    },
+    "figure7_dynamic_adaptation.csv": {
+      "name": "figure7_dynamic_adaptation.csv",
+      "sha256": "65e998540c2dfb28e704958a78f2c69a86123783fba7dad029b73b23dd999b2f",
+      "size": 11347883
+    },
+    "geo": {
+      "name": "communes-100m.geojson.gz",
+      "sha256": "4530cbf87a3af387c2da95935376f74b93eabd0a7595eacc5b7e0ed94a0b3778",
+      "size": 8237354
+    },
+    "ime_parameters.json": {
+      "name": "ime_parameters.json",
+      "sha256": "6058d604f287a1c25b50531fce9e2cb75b9e160265bad1bf4759b848f318c4d4",
+      "size": 3291
+    },
+    "pop": {
+      "name": "api_geo_communes_population.json",
+      "sha256": "84af605baa80177e22ace6a0c363f68d85d10e1186c99fc57324dbb233acde63",
+      "size": 5183242
+    },
+    "v13_phase_diagram.csv": {
+      "name": "v13_phase_diagram.csv",
+      "sha256": "6ed390166b5cb1bfc293a17c5b69940a627dad218bc61919d138025ae28203cb",
+      "size": 4878
+    }
+  },
+  "mirrors": [
+    "processed",
+    "metadata"
+  ],
+  "parameters": {
+    "T": 3,
+    "alpha": 0.95,
+    "band": 0.2,
+    "boot": 2000,
+    "conf": 32768,
+    "confirmation": [
+      2022,
+      2024
+    ],
+    "delta": 0.97,
+    "dev": [
+      2017,
+      2019
+    ],
+    "device": "cuda",
+    "diagnostic": false,
+    "elasticity": 0.3,
+    "eps_grid": [
+      0,
+      0.1,
+      0.3,
+      0.6,
+      1.0
+    ],
+    "fee_bp": 1.0,
+    "fee_grid": [
+      0,
+      0.25,
+      1,
+      4,
+      16
+    ],
+    "floor": 0.98,
+    "heads": [
+      201,
+      401,
+      801
+    ],
+    "high_floor": 0.95,
+    "kmax": 12,
+    "lam": 0.75,
+    "loading": 0.08,
+    "menu": 24,
+    "min_weight": 0.01,
+    "mode": "FRANCE_CATNAT",
+    "penetration": 0.5,
+    "phases": {
+      "bootstrap": 7,
+      "conf": 5,
+      "construction": 8,
+      "diag": 6,
+      "fit": 1,
+      "pilot": 12,
+      "qrfit": 11,
+      "qrselect": 10,
+      "search": 2,
+      "select": 3,
+      "stress": 9,
+      "val": 4
+    },
+    "price_cost": 0.01,
+    "prices": 8,
+    "proposals": 80,
+    "roots": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "search": 256,
+    "secondary": 8192,
+    "seed": 42,
+    "select": 8192,
+    "shortlist": 8,
+    "stages": 4,
+    "train": [
+      2010,
+      2016
+    ],
+    "transitions": 2000,
+    "updates": 1000,
+    "val": 16384,
+    "validation": [
+      2020,
+      2021
+    ]
+  },
+  "source": {
+    "requirements.txt": "52b72afee18ad6cc08a3139f78c436bc956b98e0c0ccd6e72bd92ec37a2d4dbe",
+    "run_ime_zoning.py": "7068d1d00b584cfd008c43ab9654215f969c898518617e29cd3c42121735af0d",
+    "zoning/__init__.py": "ee70facfb31b2515208146082d3e9839326ac258a314ed90548fc6131996266c",
+    "zoning/core.py": "86c6ba1f143c0a9ff7448281d2497c474611e6c1227398d239e6a64a087d5f79",
+    "zoning/data.py": "db711c848749ebc2b7d6d3c6c33ce0acb910b83666b25065cd741e6dcd685e55",
+    "zoning/exact.py": "6867fc2ef9504f91aa771bde3702f9fc74a4a549efcabb3fd91a780d1e88ad94",
+    "zoning/experiments.py": "10291f034e9cecc8cbdebeb6772cd833f4c8b1996399ff3a0e9664f432b0b5b8",
+    "zoning/learning.py": "e1f0071a75a5383b78bbbb9954e42f46951c38ea68165e9ad5f7d1e858850433",
+    "zoning/market.py": "c33ebcc25f943827937d65189c9e9b69f1d79d947541dd13adfce734456bf686",
+    "zoning/policies.py": "7d03762c54d67fdab0863c3fa3c02319ef8d84ade37dd5a16f511835c59fe5d7",
+    "zoning/publish.py": "7488621e850e14e76e66300ead729eabc582e681b6cb266430ce05238e31e6e5"
+  },
+  "stack": {
+    "matplotlib": "3.11.0",
+    "networkx": "3.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "pyarrow": "23.0.1",
+    "pyproj": "3.8.0",
+    "scipy": "1.18.0",
+    "shapely": "2.2.0",
+    "threadpoolctl": "3.5.0",
+    "torch": "2.12.0+cu126"
+  }
+}

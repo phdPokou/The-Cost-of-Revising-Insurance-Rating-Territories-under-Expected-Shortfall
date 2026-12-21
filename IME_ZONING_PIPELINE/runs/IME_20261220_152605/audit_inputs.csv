@@ -1,0 +1,18 @@
+source,action,before,after,reason
+V13,stress=historical,40000,20000,ledger replay only
+V13,cross-stream overlap,1000,100,selection seed 1010 vs test seed 202; historical only
+population,continental France,34969,34386,exclude islands and overseas; missing population outside scope=6
+population,keep zero residents for topology,6,6,no imputation or added population
+CatNat,restrict,247140,140787,"ICB and IRN only, by stable code"
+CatNat,restrict,140787,138263,continental department prefix; historic commune codes retained in department
+CatNat,restrict,138263,25706,event years 2010-2024
+CatNat,restrict,25706,25702,"censor at end 2025, no current-year publication in predictive covariates"
+CatNat,restrict,25702,25550,one recognition per commune and start date; earliest publication
+CatNat,historic prefix mapping,25550,25550,"49 non-current IDs aggregated by department prefix, no commune-level merge"
+CatNat,restrict,25550,10869,"TRAIN only, public by 2016-12-31"
+population,fixed vintage,34386,34386,"current geography, retrospective only; residents are not contracts"
+panel,complete grid,1099,1410,no qualifying record in a covered cell-year = zero administrative recognitions
+geometry,"continental, population file membership",35014,34386,exclude districts already covered and non-continental polygons
+geometry,make_valid,16,16,repair invalid polygons only; IDs in geometry_audit.json
+graph,positive shared boundary,237,237,Lambert 93; sensitivity includes point contact
+R2,unseen training footprints,0,0,"zero event component if unobserved, unit multiplier for economic background"

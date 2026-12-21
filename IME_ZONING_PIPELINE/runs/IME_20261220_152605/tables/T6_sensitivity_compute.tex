@@ -1,0 +1,37 @@
+\ifdefined\imebox\else\newsavebox{\imebox}\fi
+\begin{table*}[tbp]
+\centering
+\caption{Scenario sensitivity and numerical diagnostics.}
+\label{tab:sensitivity-compute}
+\small\setlength{\tabcolsep}{4pt}
+\begin{lrbox}{\imebox}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Scenario & Rows & Gain & Min & Max & Time (s) & Failure \\
+\midrule
+\addlinespace
+\multicolumn{7}{l}{A. Economic assumptions} \\
+Shared frozen & 125 & -1.890 & -61.601 & 14.555 & 150.911 & 0.000 \\
+Shared refit & 125 & -1.702 & -57.247 & 31.924 & 150.911 & 0.000 \\
+Permuted frozen & 125 & -4.234 & -41.278 & 12.625 & 150.911 & 0.000 \\
+Permuted refit & 125 & -2.894 & -28.912 & 12.625 & 150.911 & 0.000 \\
+freq\_1.25 & 5 & -1.815 & -9.962 & 3.488 & 587.691 & 0.000 \\
+signal\_0.5 & 5 & -11.259 & -31.876 & 0.000 & 587.691 & 0.000 \\
+charge\_0.98 & 5 & -0.108 & -0.542 & 0.000 & 587.691 & 0.000 \\
+\midrule
+\multicolumn{7}{l}{B. Numerical comparisons} \\
+QR 201 & 5 & -30.277 & -55.529 & -11.400 & 165.001 & 0.000 \\
+QR 401 & 5 & -38.144 & -102.952 & 3.564 & 158.352 & 0.000 \\
+QR 801 & 5 & -33.618 & -71.198 & -5.851 & 161.205 & 0.000 \\
+base & 5 & 0.770 & 0.000 & 3.850 & 35.491 & 0.000 \\
+budget2 & 5 & 1.953 & -0.241 & 3.190 & 35.491 & 0.000 \\
+menu2\_budget2 & 5 & -8.361 & -25.188 & 3.592 & 35.491 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{lrbox}
+\ifdim\wd\imebox>\linewidth\resizebox{\linewidth}{!}{\usebox{\imebox}}\else\usebox{\imebox}\fi
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\footnotesize
+Gain and range use cumulative basis points. Grid rows pool cells and roots. QR uses tail ranking and score selection against DIRECT-F. Time is elapsed per entire experiment, repeated by panel row, except QR training totals by resolution. Failure is the fraction of failed rows in a completed run. Fatal errors prevent freezing.
+\end{minipage}
+\end{table*}

@@ -1,0 +1,17 @@
+{
+  "description": "Exhaustive solutions at zero revision cost and 95\\% ES. Values are in tree units. Width is the gap between the gain bounds. Menu measures the first component of total search regret. All rows were solved by enumeration and checked by dynamic programming.",
+  "diagnostic": false,
+  "id": "T3_exact_results",
+  "roots": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "sha256": {
+    "csv": "c46698441a8d23f2c918d5a2b6b1860cc91c15269aebc9c4a9ccc092440d6d86",
+    "tex": "0472fa983c72ef935b9b1afd908837eeaba3dc6d2638558e25f520097f25053e"
+  },
+  "sources": "exact_cost_curve oracle_gaps"
+}

@@ -1,0 +1,18 @@
+{
+  "description": "Three-cell path at 95%. Dots show exact gains up to cost 2. Shading gives dual bounds, coincident when tight. The vertical line marks the rational threshold.",
+  "diagnostic": false,
+  "id": "F3_revision_value",
+  "roots": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "sha256": {
+    "pdf": "4b1ee32baa0078fdfe0c74a4579c46e394adefd4fd514c94de10ef5a75c9ef89",
+    "png": "c52243a2aee331ffbcef0543332e0f677f73b88906d4d4ce8186f665df755312",
+    "svg": "809b521b23dff948dbb9d639804f74aacff36e9c61eb6103ffa983f403019534"
+  },
+  "sources": "exact_cost_curve"
+}

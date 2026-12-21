@@ -1,0 +1,44 @@
+\ifdefined\imebox\else\newsavebox{\imebox}\fi
+\begin{table*}[tbp]
+\centering
+\caption{Exhaustive solutions at zero revision cost and 95\% ES.}
+\label{tab:exact-results}
+\small\setlength{\tabcolsep}{4pt}
+\begin{lrbox}{\imebox}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Tree & Plans & $V_F$ & $V_D$ & $c^\star$ & Width & Menu & Regret \\
+\midrule
+path3-mobile & 648 & -22.125 & -21.000 & 1.125 & 0.000 & 0.000 & 6.000 \\
+path3-stable & 648 & -21.000 & -21.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+path3-rerank & 648 & -36.400 & -36.400 & 0.000 & 2.229 & 0.000 & 0.000 \\
+path3-inelastic & 648 & -24.000 & -24.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+path3-floor & 128 & -22.969 & -22.687 & 0.281 & 0.000 & 0.563 & 0.563 \\
+path3-heterogeneous & 648 & -21.485 & -21.049 & 0.436 & 0.000 & 0.035 & 3.101 \\
+path4-mobile & 2187 & -22.167 & -20.667 & 1.500 & 0.000 & 0.000 & 0.000 \\
+path4-stable & 2187 & -20.667 & -20.667 & 0.000 & 0.000 & 0.000 & 0.000 \\
+path4-rerank & 2187 & -36.400 & -36.400 & 0.000 & 2.312 & 0.000 & 0.000 \\
+path4-inelastic & 2187 & -24.000 & -24.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+path4-floor & 507 & -23.000 & -22.667 & 0.333 & 0.000 & 1.000 & 1.000 \\
+path4-heterogeneous & 2187 & -21.446 & -20.829 & 0.617 & 0.000 & 0.004 & 2.004 \\
+path5-mobile & 5184 & -22.141 & -20.500 & 1.641 & 0.000 & 0.000 & 6.000 \\
+path5-stable & 5184 & -20.500 & -20.500 & 0.000 & 0.000 & 0.000 & 4.125 \\
+path5-rerank & 5184 & -36.400 & -36.400 & 0.000 & 2.354 & 0.000 & 0.000 \\
+path5-inelastic & 5184 & -24.000 & -24.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+path5-floor & 1296 & -23.167 & -22.656 & 0.510 & 0.000 & 1.219 & 1.344 \\
+path5-heterogeneous & 5184 & -21.409 & -20.675 & 0.734 & 0.000 & 0.000 & 0.000 \\
+grid4-mobile & 17496 & -22.167 & -20.667 & 1.500 & 0.000 & 0.000 & 0.000 \\
+grid4-stable & 17496 & -20.667 & -20.667 & 0.000 & 0.000 & 0.000 & 1.000 \\
+grid4-rerank & 17496 & -36.400 & -36.400 & 0.000 & 2.312 & 0.000 & 0.000 \\
+grid4-inelastic & 17496 & -24.000 & -24.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+grid4-floor & 7350 & -23.000 & -22.667 & 0.333 & 0.000 & 1.000 & 1.333 \\
+grid4-heterogeneous & 17496 & -21.446 & -20.829 & 0.617 & 0.000 & 0.004 & 0.954 \\
+\bottomrule
+\end{tabular}
+\end{lrbox}
+\ifdim\wd\imebox>\linewidth\resizebox{\linewidth}{!}{\usebox{\imebox}}\else\usebox{\imebox}\fi
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\footnotesize
+Values are in tree units. Width is the gap between the gain bounds. Menu measures the first component of total search regret. All rows were solved by enumeration and checked by dynamic programming.
+\end{minipage}
+\end{table*}

@@ -1,0 +1,18 @@
+{
+  "description": "Regret at 95%, averaged over costs 0, 1, 9/8, 5/4 and 8. Empty bars record zero losses up to arithmetic precision.",
+  "diagnostic": false,
+  "id": "F4_search_losses",
+  "roots": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "sha256": {
+    "pdf": "fad8fe95f74de983cfb11e1f36445b514fb73541d986a8ae897e17e0c4e9c04d",
+    "png": "6e8b367bf3c66f0f9f3056f1fa3e66405a2e32c669d776249309826e1914ba83",
+    "svg": "df873522f7beb299626e13a5783aaa5625649565d488ac72d1284b7c81dfe2dc"
+  },
+  "sources": "oracle_gaps"
+}

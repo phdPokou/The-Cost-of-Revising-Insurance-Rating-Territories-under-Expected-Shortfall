@@ -1,0 +1,30 @@
+\ifdefined\imebox\else\newsavebox{\imebox}\fi
+\begin{table*}[tbp]
+\centering
+\caption{Discounted simulated flows and retained exposures.}
+\label{tab:accounts}
+\small\setlength{\tabcolsep}{4pt}
+\begin{lrbox}{\imebox}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Procedure & Prem. & Loss & Price & Map & Net & Vol. & High & Cover & Moves \\
+\midrule
+ADMIN-IND & 314.509 & 291.633 & 0.070 & 0.000 & 22.806 & 1.000 & 1.002 & 1.000 & 0.000 \\
+ANNUAL & 314.449 & 291.561 & 0.116 & 0.015 & 22.756 & 1.000 & 1.002 & 1.000 & 1.424 \\
+ANNUAL-ROOT & 314.418 & 291.590 & 0.150 & 0.012 & 22.666 & 1.000 & 0.997 & 1.000 & 1.123 \\
+COMMON-ROOT & 314.452 & 291.744 & 0.059 & 0.005 & 22.643 & 1.001 & 0.988 & 1.000 & 0.484 \\
+DIRECT-D & 314.452 & 291.763 & 0.042 & 0.000 & 22.647 & 1.001 & 0.986 & 1.000 & 0.000 \\
+DIRECT-F & 314.455 & 291.760 & 0.042 & 0.000 & 22.653 & 1.001 & 0.987 & 1.000 & 0.000 \\
+DIRECT-MEAN & 314.544 & 291.680 & 0.012 & 0.000 & 22.852 & 1.000 & 1.002 & 1.000 & 0.000 \\
+FIX-PRICE & 314.467 & 291.749 & 0.041 & 0.000 & 22.676 & 1.001 & 0.988 & 1.000 & 0.000 \\
+MYOPIC-NET & 314.440 & 291.720 & 0.142 & 0.011 & 22.568 & 1.000 & 0.996 & 1.000 & 1.057 \\
+UNION & 314.455 & 291.760 & 0.042 & 0.000 & 22.653 & 1.001 & 0.987 & 1.000 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{lrbox}
+\ifdim\wd\imebox>\linewidth\resizebox{\linewidth}{!}{\usebox{\imebox}}\else\usebox{\imebox}\fi
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\footnotesize
+Flows use scenario units per unit of reference exposure. Price and Map are adjustment costs. Volume, upper-risk volume and covered expected loss are annual ratios to their own references. Moves count revisions after inception.
+\end{minipage}
+\end{table*}

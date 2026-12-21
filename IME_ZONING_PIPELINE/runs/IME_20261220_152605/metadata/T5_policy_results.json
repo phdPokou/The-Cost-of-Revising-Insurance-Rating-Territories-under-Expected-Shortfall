@@ -1,0 +1,17 @@
+{
+  "description": "Paired simulated performance of frozen policies. The first three measures use discounted scenario units. Differences from DIRECT-F and their range are in cumulative basis points. Half-width is half the span of a conditional 95\\% paired percentile interval. The unit of replication is a fitted policy.",
+  "diagnostic": false,
+  "id": "T5_policy_results",
+  "roots": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "sha256": {
+    "csv": "c35fa4633ef0b0b1da85f0a7180e4c22adffb7afe7ffedfb469f6ee4034cd99c",
+    "tex": "f591940ca86e80f16d232237fdc0fa8becd9dc9dbf1ed0d6fa19daccdc7d0567"
+  },
+  "sources": "seed_scores paired_uncertainty"
+}

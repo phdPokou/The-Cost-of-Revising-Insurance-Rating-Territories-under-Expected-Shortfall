@@ -1,0 +1,9 @@
+{
+  "backend_test": "CPU/CUDA",
+  "checkpoint_replay": true,
+  "device": "cuda",
+  "distinct_streams": 60,
+  "gradient_max_error": 6.973588373426765e-16,
+  "last_matmul_max_error": 0.0,
+  "ordered_replay": true
+}

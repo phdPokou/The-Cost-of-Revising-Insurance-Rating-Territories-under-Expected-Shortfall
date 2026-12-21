@@ -1,0 +1,18 @@
+{
+  "description": "Mobile relative to fixed, root 101, last period after two negative signals. Solid and dashed boundaries denote additions and removals. Deciles average departmental percentage changes without weights.",
+  "diagnostic": false,
+  "id": "F5_retained_exposure",
+  "roots": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "sha256": {
+    "pdf": "cfcdeb96ac378cc2e721f4aceb2a1601f2937a54d7b24fd62334806acfc36e13",
+    "png": "f2fe5f67c597ea96ce594bef8bc157177dfa59eace99f6d34fe3ab4094edeaf4",
+    "svg": "3853f577313e4c30fd2aea32b5ece4f71a46086d0b62030fcf96198b97de855a"
+  },
+  "sources": "cell_effects boundaries"
+}

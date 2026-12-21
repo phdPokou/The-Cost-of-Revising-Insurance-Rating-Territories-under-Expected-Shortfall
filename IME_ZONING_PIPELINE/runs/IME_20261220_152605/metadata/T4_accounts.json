@@ -1,0 +1,17 @@
+{
+  "description": "Discounted simulated flows and retained exposures. Flows use scenario units per unit of reference exposure. Price and Map are adjustment costs. Volume, upper-risk volume and covered expected loss are annual ratios to their own references. Moves count revisions after inception.",
+  "diagnostic": false,
+  "id": "T4_accounts",
+  "roots": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "sha256": {
+    "csv": "246181c678ddcb9cc470d7ae4dbd70daa707cfda54f9c029f9a6783dbb8e060e",
+    "tex": "5bbfd3a398c8907d8c749dad20fb876da100f6fed76dfb8e001eefbe1dfcbe2a"
+  },
+  "sources": "ledger_summary coverage_summary"
+}

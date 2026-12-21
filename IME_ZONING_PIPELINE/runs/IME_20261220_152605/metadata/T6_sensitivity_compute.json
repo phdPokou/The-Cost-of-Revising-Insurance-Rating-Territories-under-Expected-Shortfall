@@ -1,0 +1,17 @@
+{
+  "description": "Scenario sensitivity and numerical diagnostics. Gain and range use cumulative basis points. Grid rows pool cells and roots. QR uses tail ranking and score selection against DIRECT-F. Time is elapsed per entire experiment, repeated by panel row, except QR training totals by resolution. Failure is the fraction of failed rows in a completed run. Fatal errors prevent freezing.",
+  "diagnostic": false,
+  "id": "T6_sensitivity_compute",
+  "roots": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "sha256": {
+    "csv": "f6dc74a63a78c69403bfce21d41082c07f4649d461bf117d8d0acdd1feaf0c6d",
+    "tex": "24e4bd487ef45010fc700ba933b5ca8a3589412695c7bd2390b3ce1e54a5f91e"
+  },
+  "sources": "stress_cells sensitivity qr_diagnostics qr_scores numerical logs/timing"
+}

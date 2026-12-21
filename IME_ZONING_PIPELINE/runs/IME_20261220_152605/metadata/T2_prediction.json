@@ -1,0 +1,17 @@
+{
+  "description": "Administrative validation in continental France, 2022--2024. O/P is the observed to predicted ratio. MAE is per 1,000 commune-years. Joint and Sim. are observed and simulated conditional neighbour exceedance frequencies. QL90 is mean pinball loss per department-year in counts.",
+  "diagnostic": false,
+  "id": "T2_prediction",
+  "roots": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "sha256": {
+    "csv": "9fe8c7d66309a7c2e0c8f3f676773c658b3acbfccbb15d527c06be608955350a",
+    "tex": "b03495ba662ce47e1758a9bf946911eb982c0ac5b8f7873777babfd1eb3fc7cd"
+  },
+  "sources": "observed_metrics"
+}

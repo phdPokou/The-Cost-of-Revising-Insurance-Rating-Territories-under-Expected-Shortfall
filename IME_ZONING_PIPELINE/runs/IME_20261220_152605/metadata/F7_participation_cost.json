@@ -1,0 +1,18 @@
+{
+  "description": "Refitted mobile minus fixed. Hatching denotes a linearized conditional Monte Carlo half-width above 0.5 bp. Crosses denote unavailable cells. Values are rounded to 0.1 bp. No interpolation.",
+  "diagnostic": false,
+  "id": "F7_participation_cost",
+  "roots": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "sha256": {
+    "pdf": "4d53272daed37a2e049798acc0eb570cfa45124642e2c08992e10186ca11886c",
+    "png": "dc1b47e5a5f19b8da97c58444a3c4600e4ef3cab0ebf7e8ba937ee039b287a50",
+    "svg": "9275625a724fabe3288d13834eb19f3cea5afe24921f986c51886838ac4e1d36"
+  },
+  "sources": "stress_cells"
+}

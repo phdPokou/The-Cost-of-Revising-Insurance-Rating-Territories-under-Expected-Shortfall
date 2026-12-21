@@ -1,0 +1,18 @@
+{
+  "description": "R1 administrative recognitions, 2022–24. Hatching indicates fewer than 200 communes. Connected dots follow predicted-rate deciles, from dark to light. Dashed line denotes calibration.",
+  "diagnostic": false,
+  "id": "F2_risk_validation",
+  "roots": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "sha256": {
+    "pdf": "f64d78ab15f0f066cf5eba9dd13d528712cc35d13b97f25ea0b2519083eb4677",
+    "png": "7ee1c34a9e2ce47454b1e0df14eb22971f79010fc990f9126bddc0da3a3596bf",
+    "svg": "01b17c4b9185039cd4940caae2a2d9acd362b462e84f0f2d9c5fdf85f6424d45"
+  },
+  "sources": "geo_errors calibration_bins"
+}

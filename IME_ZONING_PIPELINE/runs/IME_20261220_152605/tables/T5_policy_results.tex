@@ -1,0 +1,30 @@
+\ifdefined\imebox\else\newsavebox{\imebox}\fi
+\begin{table*}[tbp]
+\centering
+\caption{Paired simulated performance of frozen policies.}
+\label{tab:policy-results}
+\small\setlength{\tabcolsep}{4pt}
+\begin{lrbox}{\imebox}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Procedure & Mean & ES & $J$ & $\Delta J$ & Half-width & Min & Max & Runs \\
+\midrule
+ADMIN-IND & 22.806 & 407.890 & -283.112 & -50.078 & 1.679 & -51.781 & -48.409 & 5 \\
+ANNUAL & 22.756 & 407.305 & -282.723 & -37.701 & 2.112 & -40.316 & -34.567 & 5 \\
+ANNUAL-ROOT & 22.666 & 406.464 & -282.182 & -20.518 & 1.857 & -23.534 & -18.881 & 5 \\
+COMMON-ROOT & 22.643 & 405.526 & -281.501 & 1.131 & 0.405 & 0.000 & 2.234 & 5 \\
+DIRECT-D & 22.647 & 405.556 & -281.520 & 0.548 & 0.338 & 0.000 & 2.741 & 5 \\
+DIRECT-F & 22.653 & 405.586 & -281.537 & 0.000 & 0.000 & 0.000 & 0.000 & 5 \\
+DIRECT-MEAN & 22.852 & 408.140 & -283.253 & -54.563 & 1.672 & -55.564 & -52.384 & 5 \\
+FIX-PRICE & 22.676 & 405.686 & -281.588 & -1.635 & 0.582 & -4.849 & 0.153 & 5 \\
+MYOPIC-NET & 22.568 & 406.808 & -282.538 & -31.841 & 1.768 & -50.660 & -9.056 & 5 \\
+UNION & 22.653 & 405.586 & -281.537 & 0.000 & 0.000 & 0.000 & 0.000 & 5 \\
+\bottomrule
+\end{tabular}
+\end{lrbox}
+\ifdim\wd\imebox>\linewidth\resizebox{\linewidth}{!}{\usebox{\imebox}}\else\usebox{\imebox}\fi
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\footnotesize
+The first three measures use discounted scenario units. Differences from DIRECT-F and their range are in cumulative basis points. Half-width is half the span of a conditional 95\% paired percentile interval. The unit of replication is a fitted policy.
+\end{minipage}
+\end{table*}

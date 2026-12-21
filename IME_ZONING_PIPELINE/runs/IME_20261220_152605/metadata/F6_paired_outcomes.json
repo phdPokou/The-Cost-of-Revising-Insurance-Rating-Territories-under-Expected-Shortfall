@@ -1,0 +1,18 @@
+{
+  "description": "Paired simulated differences from DIRECT-F in cumulative reference premium basis points. One marker per root and method. Identical coordinates overlap. The dashed line has slope −1/0.75.",
+  "diagnostic": false,
+  "id": "F6_paired_outcomes",
+  "roots": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "sha256": {
+    "pdf": "cab093063cb7b0c8f32dfbd530873cc1796f6ef6159baa67a732af4158b642b5",
+    "png": "5ea6b4aac3fa2fd06a4e45e38578d2e25c2e4efa14b32e9f01cc0579d8346df0",
+    "svg": "10767bed80a75b4a67e8831124e82fd4559895e02c7e5f32076d368423b3b0a0"
+  },
+  "sources": "seed_scores"
+}
